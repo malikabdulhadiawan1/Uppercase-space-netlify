@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Balloon Pop Garden privacy policy</title>
+<style>body{margin:3rem auto;padding:0 1.3rem;max-width:44rem;font:18px/1.6 system-ui;color:#193452;background:#f8fffe}h1,h2{line-height:1.2;color:#086459}h2{margin-top:2rem}a{color:#005b99;overflow-wrap:anywhere}</style>
+</head><body><main>
+<h1>Balloon Pop Garden privacy policy</h1>
+<p>21 December 2026 • Uppercase.space • com.uppercase.funballoonpopgarden</p>
+<h2>For parents and guardians</h2>
+<p>Balloon Pop Garden is designed for ages 2 to 4. Children can play three gardens offline without entering a name, email, age, or any other personal details. There is no account, chat, public profile, location request, camera, microphone, or photo access. The arithmetic question is checked locally and the answer is discarded.</p>
+<h2>Local storage</h2>
+<p>The app stores garden progress, earned stickers, activity selection, preferences, quiet mode and a timestamp for a verified purchase in private app storage. No garden or tap history is uploaded to Uppercase.space. Clear app storage in Android Settings or uninstall to erase local progress and preferences. Google Play purchase history is separate.</p>
+<h2>Advertising and privacy choices</h2>
+<p>Children may see a single labeled Google AdMob banner below the garden selection menu or the completed garden. It is separate from play controls and is removed by the Ocean Garden purchase. The game requests child-directed treatment, a G content limit and no personalized advertising. The Android advertising ID permission is removed. Google’s consent SDK is configured for users under the age of consent. Privacy options are shown when required and available. There are no ads during active play, in the sticker book or on purchase screens.</p>
+<p>Google’s mobile ads and consent services may process IP address (which can indicate approximate location), app or ad interactions, diagnostics, device information and permitted identifiers for serving ads, measurement, consent and fraud prevention. These services may communicate with Google over the internet. Uppercase.space does not sell children’s data or run a separate analytics service. Read <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a> and <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a> for Google’s processing, retention and controls.</p>
+<h2>Purchases and other services</h2>
+<p>Google Play handles the optional one-time Ocean Garden purchase and restoration. The app checks purchase status with Google Play, processes product and signed purchase details on the device, and acknowledges verified transactions. The developer does not receive your payment card details through the game. Play may retain transaction records under its own terms. Network and billing access support these services. Background service and wake permissions come from included libraries.</p>
+<p>Parents can open external sites, share a listing link, or launch an email app. Those services follow their own policies. If you email support, we use your email address and message to handle the request. Please do not include personal information about a child.</p>
+<h2>Contact and changes</h2>
+<p>For access, correction or deletion requests, or if you believe a child sent personal information, contact Malik Abdul Hadi at Uppercase.space@gmail.com. We will review the request and remove information we control when appropriate. Updates will be posted on this page with a revised date.</p>
+</main><div class="copy-bar" role="group" aria-label="Quick copy actions">
+  <button class="copy-btn copy-email" type="button" data-copy="uppercase.space@gmail.com" aria-label="Copy email address">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+    <span>Copy Email</span>
+  </button>
+  <button class="copy-btn copy-web" type="button" data-copy="https://uppercase.space" aria-label="Copy website address">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+    <span>Copy Web Address</span>
+  </button>
+</div>
+<script>
+(function(){
+  var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var canHover = window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+  if (!reduceMotion && canHover) {
+    document.querySelectorAll('.app-card, .policy-card').forEach(function(card){
+      card.addEventListener('pointermove', function(e){
+        var r = card.getBoundingClientRect();
+        var px = (e.clientX - r.left) / r.width;
+        var py = (e.clientY - r.top) / r.height;
+        var ry = (px - 0.5) * 11;
+        var rx = (0.5 - py) * 9;
+        card.classList.add('is-tilting');
+        card.style.setProperty('--rx', rx.toFixed(2) + 'deg');
+        card.style.setProperty('--ry', ry.toFixed(2) + 'deg');
+        card.style.setProperty('--mx', (px * 100).toFixed(1) + '%');
+        card.style.setProperty('--my', (py * 100).toFixed(1) + '%');
+      });
+      card.addEventListener('pointerleave', function(){
+        card.classList.remove('is-tilting');
+        card.style.setProperty('--rx', '0deg');
+        card.style.setProperty('--ry', '0deg');
+      });
+    });
+  }
+  var checkSvg='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>';
+  function copyText(text,cb){
+    if(navigator.clipboard&&window.isSecureContext){
+      navigator.clipboard.writeText(text).then(cb,fallback);
+    }else{fallback();}
+    function fallback(){
+      var ta=document.createElement('textarea');
+      ta.value=text;ta.style.position='fixed';ta.style.opacity='0';
+      document.body.appendChild(ta);ta.focus();ta.select();
+      try{document.execCommand('copy');}catch(e){}
+      document.body.removeChild(ta);cb();
+    }
+  }
+  document.addEventListener('click',function(e){
+    var btn=e.target.closest('.copy-btn[data-copy], .copy-btn[data-copy-url]');
+    if(!btn)return;
+    var val=btn.hasAttribute('data-copy-url') ? window.location.href : btn.getAttribute('data-copy');
+    if(!btn.dataset.origHtml)btn.dataset.origHtml=btn.innerHTML;
+    copyText(val,function(){
+      btn.classList.add('is-copied');
+      btn.innerHTML=checkSvg+'<span>Copied!</span>';
+      clearTimeout(btn._t);
+      btn._t=setTimeout(function(){
+        btn.classList.remove('is-copied');
+        btn.innerHTML=btn.dataset.origHtml;
+      },1600);
+    });
+  });
+})();
+</script>
+</body></html>

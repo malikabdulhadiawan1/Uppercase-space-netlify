@@ -1,0 +1,977 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Uppercase.space – Games &amp; Apps</title>
+<meta name="description" content="Fun Android games and apps by Uppercase.space – developed by Malik Abdul Hadi, Pakistan.">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <div class="header-inner">
+    <h1>UPPERCASE.SPACE</h1>
+    <p>Fun little games and apps for Android</p>
+    <div class="header-pills" aria-label="Studio highlights">
+      <span class="header-pill pill-green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/></svg>38 Android Titles</span>
+      <span class="header-pill pill-amber"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.87v16.26c0 .8.87 1.29 1.56.88l13.94-8.13a1.02 1.02 0 0 0 0-1.76L6.56 2.99A1.02 1.02 0 0 0 5 3.87z"/></svg>Free on Google Play</span>
+      <span class="header-pill">Made in Pakistan <svg class="pk-flag" viewBox="0 0 30 20" role="img" aria-label="Pakistan flag"><rect width="30" height="20" fill="#01411C"/><rect width="7.5" height="20" fill="#FFFFFF"/><circle cx="19" cy="10" r="5.5" fill="#FFFFFF"/><circle cx="20.6" cy="8.9" r="4.8" fill="#01411C"/><path d="M21.8,6.6 L22.3,8 L23.8,8 L22.6,8.9 L23,10.3 L21.8,9.4 L20.6,10.3 L21,8.9 L19.8,8 L21.3,8 Z" fill="#FFFFFF"/></svg></span>
+    </div>
+<div class="copy-bar" role="group" aria-label="Quick copy actions">
+  <button class="copy-btn copy-email" type="button" data-copy="uppercase.space@gmail.com" aria-label="Copy email address">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+    <span>Copy Email</span>
+  </button>
+  <button class="copy-btn copy-web" type="button" data-copy="https://uppercase.space" aria-label="Copy website address">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+    <span>Copy Web Address</span>
+  </button>
+</div>
+  </div>
+</header>
+
+<main>
+  <!-- Toolbar: filters + live search -->
+  <div class="toolbar">
+    <div class="filter-bar" role="group" aria-label="Filter by category">
+      <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/></svg>
+        All <span class="filter-count">37</span>
+      </button>
+      <button class="filter-btn" type="button" data-filter="game" aria-pressed="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="6" x2="10" y1="12" y2="12"/><line x1="8" x2="8" y1="10" y2="14"/><line x1="15" x2="15.01" y1="13" y2="13"/><line x1="18" x2="18.01" y1="11" y2="11"/><rect x="2" y="6" width="20" height="12" rx="6"/></svg>
+        Games <span class="filter-count">10</span>
+      </button>
+      <button class="filter-btn" type="button" data-filter="app" aria-pressed="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2.5"/><path d="M12 18h.01"/></svg>
+        Apps <span class="filter-count">27</span>
+      </button>
+    </div>
+    <div class="search-wrap">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+      <input id="catalog-search" class="search-input" type="search" placeholder="Search games, apps or #tags..." aria-label="Search games and apps">
+    </div>
+  </div>
+
+  <!--
+    To replace any app icon later: swap the matching file inside /icons/
+    (or update its <img src="/icons/..."> path below).
+  -->
+  <div class="grid" id="catalog-grid">
+    <article class="card app-card" data-category="game">
+      <div class="card-head">
+        <div class="app-icon"><img src="/icons/kiteflying.png" alt="Kite Flying : Battle Game icon" width="72" height="72"></div>
+        <div class="card-meta">
+          <div class="badge-row">
+            <span class="tag tag-new">New</span>
+            <span class="tag tag-gold">Arcade · Offline</span>
+          </div>
+          <h2>Kite Flying : Battle Game</h2>
+        </div>
+      </div>
+      <p class="card-desc">Authentic rooftop kite-fighting simulator with wide rooftop &amp; first-person sky ZOOM duels, 60+ Patang, Tukkal, Veloster &amp; Raia kites, 12 cutting lines, 4 festival arenas, 500 campaign stages with boss duels, Endless mode, and daily challenges.</p>
+      <div class="capsule-row"><span class="capsule cap-game">#Game</span><span class="capsule cap-android">#Android</span><span class="capsule cap-offline">#Offline</span><span class="capsule cap-free">#Free</span></div>
+      <div class="links">
+        <a href="https://play.google.com/store/apps/details?id=com.uppercase.kiteflying" target="_blank" rel="noopener">
+          <svg class="btn-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.87v16.26c0 .8.87 1.29 1.56.88l13.94-8.13a1.02 1.02 0 0 0 0-1.76L6.56 2.99A1.02 1.02 0 0 0 5 3.87z"/></svg>
+          Google Play
+        </a>
+        <a class="alt" href="/privacy/kiteflying/">Privacy Policy</a>
+      </div>
+    </article>
+    <article class="card app-card" data-category="app">
+      <div class="card-head">
+        <div class="app-icon"><img src="/icons/babyphone.png" alt="Baby Phone: Kids Safe Mode icon" width="72" height="72"></div>
+        <div class="card-meta">
+          <div class="badge-row">
+            <span class="tag tag-new">New</span>
+            <span class="tag tag-purple">Kids · Ages 1–4</span>
+          </div>
+          <h2>Baby Phone: Kids Safe Mode</h2>
+        </div>
+      </div>
+      <p class="card-desc">3D decoy smartphone for toddlers aged 1–4 with Android App Pinning Kids Safe Mode, adult Parent Gate, Sleepy Phone bedtime timer, animal calls, emoji chat, rainbow piano, Pop-It, and 100%-private toy camera.</p>
+      <div class="capsule-row"><span class="capsule cap-app">#App</span><span class="capsule cap-android">#Android</span><span class="capsule cap-family">#FamilyFriendly</span></div>
+      <div class="links">
+        <a href="https://play.google.com/store/apps/details?id=com.uppercase.babyphone" target="_blank" rel="noopener">
+          <svg class="btn-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.87v16.26c0 .8.87 1.29 1.56.88l13.94-8.13a1.02 1.02 0 0 0 0-1.76L6.56 2.99A1.02 1.02 0 0 0 5 3.87z"/></svg>
+          Google Play
+        </a>
+        <a class="alt" href="/privacy/babyphone/">Privacy Policy</a>
+      </div>
+    </article>
+<article class="card app-card" data-category="game"><div class='card-head'><div class='app-icon'><img src='/icons/funballoonpopgarden.svg' width='64' height='64' alt='Pink bunny balloon'></div><div class='card-meta'><h2>Balloon Pop Garden</h2><span class='tag tag-purple'>Preschool · Game</span></div></div><p class='card-desc'>Pop five smiling balloons to grow a flower. Enjoy a quiet meadow offline, with an optional Ocean Garden for families.</p>
+      <div class="capsule-row"><span class="capsule cap-game">#Game</span><span class="capsule cap-android">#Android</span><span class="capsule cap-offline">#Offline</span><span class="capsule cap-family">#FamilyFriendly</span></div><div class='links'><a href='https://play.google.com/store/apps/details?id=com.uppercase.funballoonpopgarden'>Google Play</a><a class='alt' href='/privacy/funballoonpopgarden/'>Privacy Policy</a></div></article>
+
+    <article class="card app-card" data-category="game">
+      <div class="card-head">
+        <div class="app-icon"><img src="/icons/funbabypiano.png" width="72" height="72" alt="Fun Baby Piano icon"></div>
+        <div class="card-meta"><span class="tag tag-blue">Music</span><h2>Fun Baby Piano</h2><p class="pkg">com.uppercase.funbabypiano</p></div>
+      </div>
+      <p class="card-desc">Tap rainbow keys, play chords and follow glowing melodies. Includes piano, bells and kitten sounds, with optional percussion in the Family Pack.</p>
+      <div class="capsule-row"><span class="capsule cap-game">#Game</span><span class="capsule cap-android">#Android</span><span class="capsule cap-family">#FamilyFriendly</span></div>
+      <div class="links single"><a href="/privacy/funbabypiano/">Privacy policy</a></div>
+    </article>
+    <article class="card app-card" data-category="app">
+      <div class="card-head">
+        <div class="app-icon"><img src="/icons/spoolscale3d.png" alt="SpoolScale 3D Inventory icon" width="72" height="72"></div>
+        <div class="card-meta">
+          <div class="badge-row">
+            <span class="tag tag-new">New</span>
+            <span class="tag tag-purple">Tools · Global</span>
+          </div>
+          <h2>SpoolScale 3D Inventory</h2>
+        </div>
+      </div>
+      <p class="card-desc">Zero-server offline 3D printing filament tracker &amp; Instant Scale-to-Grams calculator: 240+ crowdsourced empty-spool tare weights, QR sticker sheets &amp; camera scanner, print job cost logs, and multi-printer nozzle maintenance alerts.</p>
+      <div class="capsule-row"><span class="capsule cap-app">#App</span><span class="capsule cap-android">#Android</span><span class="capsule cap-offline">#Offline</span><span class="capsule cap-util">#Utility</span></div>
+      <div class="links">
+        <a href="https://play.google.com/store/apps/details?id=com.uppercase.spoolscale3d" target="_blank" rel="noopener">
+          <svg class="btn-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.87v16.26c0 .8.87 1.29 1.56.88l13.94-8.13a1.02 1.02 0 0 0 0-1.76L6.56 2.99A1.02 1.02 0 0 0 5 3.87z"/></svg>
+          Google Play
+        </a>
+        <a class="alt" href="/privacy/spoolscale3d/">Privacy Policy</a>
+      </div>
+    </article>
+
+    <article class="card app-card" data-category="app">
+      <div class="card-head">
+        <div class="app-icon"><img src="/icons/familycabinhytte.png" alt="Family Cabin &amp; Hytte Share icon" width="72" height="72"></div>
+        <div class="card-meta">
+          <div class="badge-row">
+            <span class="tag tag-new">New</span>
+            <span class="tag tag-green">House &amp; Home · NO / Global</span>
+          </div>
+          <h2>Family Cabin &amp; Hytte Share</h2>
+        </div>
+      </div>
+      <p class="card-desc">Offline-first family cabin operations &amp; digital hyttebok: shared booking calendar, fair Påske/Jul holiday rotation tracker, Ankomst &amp; Avreise winterization checklists with photo proof, live MET Norway &amp; SeNorge roof snow-load alerts, and shared cost settlements with instant PDF/CSV exports.</p>
+      <div class="capsule-row"><span class="capsule cap-app">#App</span><span class="capsule cap-android">#Android</span><span class="capsule cap-offline">#Offline</span><span class="capsule cap-family">#FamilyFriendly</span></div>
+      <div class="links">
+        <a href="https://play.google.com/store/apps/details?id=com.uppercase.familycabinhytte" target="_blank" rel="noopener">
+          <svg class="btn-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.87v16.26c0 .8.87 1.29 1.56.88l13.94-8.13a1.02 1.02 0 0 0 0-1.76L6.56 2.99A1.02 1.02 0 0 0 5 3.87z"/></svg>
+          Google Play
+        </a>
+        <a class="alt" href="/privacy/familycabinhytte/">Privacy Policy</a>
+      </div>
+    </article>
+
+    <article class="card app-card" data-category="app">
+      <div class="card-head">
+        <div class="app-icon"><img src="/icons/balkonsolarroi.png" alt="BalkonSolar ROI icon" width="72" height="72"></div>
+        <div class="card-meta">
+          <div class="badge-row">
+            <span class="tag tag-new">New</span>
+            <span class="tag tag-gold">Tools · DE</span>
+          </div>
+          <h2>BalkonSolar ROI</h2>
+        </div>
+      </div>
+      <p class="card-desc">Hardware-agnostic German 800W Balkonkraftwerk planner &amp; amortization tracker: live compass &amp; tilt meter, PVGIS solar yield forecast, &ldquo;Battery Worth It?&rdquo; ROI simulator, monthly payback log, and free § 554 BGB landlord letter PDFs.</p>
+      <div class="capsule-row"><span class="capsule cap-app">#App</span><span class="capsule cap-android">#Android</span><span class="capsule cap-util">#Utility</span></div>
+      <div class="links">
+        <a href="https://play.google.com/store/apps/details?id=com.uppercase.balkonsolarroi" target="_blank" rel="noopener">
+          <svg class="btn-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.87v16.26c0 .8.87 1.29 1.56.88l13.94-8.13a1.02 1.02 0 0 0 0-1.76L6.56 2.99A1.02 1.02 0 0 0 5 3.87z"/></svg>
+          Google Play
+        </a>
+        <a class="alt" href="/privacy/balkonsolarroi/">Privacy Policy</a>
+      </div>
+    </article>
+
+    <article class="card app-card" data-category="app">
+      <div class="card-head">
+        <div class="app-icon"><img src="/icons/billshieldeob.png" alt="BillShield EOB icon" width="72" height="72"></div>
+        <div class="card-meta">
+          <div class="badge-row">
+            <span class="tag tag-new">New</span>
+            <span class="tag tag-coral">Finance · US</span>
+          </div>
+          <h2>BillShield EOB</h2>
+        </div>
+      </div>
+      <p class="card-desc">Offline-first U.S. medical bill &amp; EOB claim auditor: pairs hospital invoices to EOBs with "DO NOT PAY YET" holds, on-device ML Kit OCR, plain-English CMS CPT decoder &amp; duplicate checker, deductible/OOP tracker, and free dispute letter PDFs.</p>
+      <div class="capsule-row"><span class="capsule cap-app">#App</span><span class="capsule cap-android">#Android</span><span class="capsule cap-offline">#Offline</span><span class="capsule cap-util">#Utility</span></div>
+      <div class="links">
+        <a href="https://play.google.com/store/apps/details?id=com.uppercase.billshieldeob" target="_blank" rel="noopener">
+          <svg class="btn-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.87v16.26c0 .8.87 1.29 1.56.88l13.94-8.13a1.02 1.02 0 0 0 0-1.76L6.56 2.99A1.02 1.02 0 0 0 5 3.87z"/></svg>
+          Google Play
+        </a>
+        <a class="alt" href="/privacy/billshieldeob/">Privacy Policy</a>
+      </div>
+    </article>
+
+    <article class="card app-card" data-category="app">
+      <div class="card-head">
+        <div class="app-icon"><img src="/icons/nebenkostencheckde.png" alt="NebenkostenCheck DE icon" width="72" height="72"></div>
+        <div class="card-meta">
+          <div class="badge-row">
+            <span class="tag tag-new">New</span>
+            <span class="tag tag-green">House &amp; Home · DE</span>
+          </div>
+          <h2>NebenkostenCheck DE</h2>
+        </div>
+      </div>
+      <p class="card-desc">Offline German Nebenkosten &amp; CO2KostAufG self-auditor: § 556 BGB 12-month deadline validator, on-device OCR screening all 17 BetrKV items &amp; banned fees, 10-stage CO₂ landlord rebate calculator, and § 259 BGB Widerspruch PDF generator.</p>
+      <div class="capsule-row"><span class="capsule cap-app">#App</span><span class="capsule cap-android">#Android</span><span class="capsule cap-offline">#Offline</span><span class="capsule cap-util">#Utility</span></div>
+      <div class="links">
+        <a href="https://play.google.com/store/apps/details?id=com.uppercase.nebenkostencheckde" target="_blank" rel="noopener">
+          <svg class="btn-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.87v16.26c0 .8.87 1.29 1.56.88l13.94-8.13a1.02 1.02 0 0 0 0-1.76L6.56 2.99A1.02 1.02 0 0 0 5 3.87z"/></svg>
+          Google Play
+        </a>
+        <a class="alt" href="/privacy/nebenkostencheckde/">Privacy Policy</a>
+      </div>
+    </article>
+
+    <article class="card app-card" data-category="app">
+      <div class="card-head">
+        <div class="app-icon"><img src="/icons/hawkeropensg.png" alt="HawkerOpen SG icon" width="72" height="72"></div>
+        <div class="card-meta">
+          <div class="badge-row">
+            <span class="tag tag-new">New</span>
+            <span class="tag tag-coral">Food &amp; Drink · SG</span>
+          </div>
+          <h2>HawkerOpen SG</h2>
+        </div>
+      </div>
+      <p class="card-desc">Offline-first Singapore hawker closure guide powered by official NEA Data.gov.sg open data: Top-5 Home Screen widget, 8 PM night-before cleaning &amp; R&amp;R alerts, nearby open alternatives, and stall rest-day tracking.</p>
+      <div class="capsule-row"><span class="capsule cap-app">#App</span><span class="capsule cap-android">#Android</span><span class="capsule cap-offline">#Offline</span><span class="capsule cap-free">#Free</span></div>
+      <div class="links">
+        <a href="https://play.google.com/store/apps/details?id=com.uppercase.hawkeropensg" target="_blank" rel="noopener">
+          <svg class="btn-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.87v16.26c0 .8.87 1.29 1.56.88l13.94-8.13a1.02 1.02 0 0 0 0-1.76L6.56 2.99A1.02 1.02 0 0 0 5 3.87z"/></svg>
+          Google Play
+        </a>
+        <a class="alt" href="/privacy/hawkeropensg/">Privacy Policy</a>
+      </div>
+    </article>
+
+    <article class="card app-card" data-category="app">
+      <div class="card-head">
+        <div class="app-icon"><img src="/icons/shoeboxhsa.png" alt="ShoeboxHSA icon" width="72" height="72"></div>
+        <div class="card-meta">
+          <div class="badge-row">
+            <span class="tag tag-new">New</span>
+            <span class="tag tag-coral">Finance · US</span>
+          </div>
+          <h2>ShoeboxHSA: HSA &amp; FSA Vault</h2>
+        </div>
+      </div>
+      <p class="card-desc">Offline-first U.S. HSA &amp; FSA receipt vault with 3-second on-device ML Kit OCR scanning, 30-year compounding &amp; FIFO cash draw planner, FSA deadline alerts, and free Form 8889 PDF/CSV exports.</p>
+      <div class="capsule-row"><span class="capsule cap-app">#App</span><span class="capsule cap-android">#Android</span><span class="capsule cap-offline">#Offline</span><span class="capsule cap-util">#Utility</span></div>
+      <div class="links">
+        <a href="https://play.google.com/store/apps/details?id=com.uppercase.shoeboxhsa" target="_blank" rel="noopener">
+          <svg class="btn-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.87v16.26c0 .8.87 1.29 1.56.88l13.94-8.13a1.02 1.02 0 0 0 0-1.76L6.56 2.99A1.02 1.02 0 0 0 5 3.87z"/></svg>
+          Google Play
+        </a>
+        <a class="alt" href="/privacy/shoeboxhsa/">Privacy Policy</a>
+      </div>
+    </article>
+
+    <article class="card app-card" data-category="app">
+      <div class="card-head">
+        <div class="app-icon"><img src="/icons/rucbuddynz.png" alt="RUC Buddy NZ icon" width="72" height="72"></div>
+        <div class="card-meta">
+          <div class="badge-row">
+            <span class="tag tag-new">New</span>
+            <span class="tag tag-green">Auto &amp; Vehicles · NZ</span>
+          </div>
+          <h2>RUC Buddy NZ</h2>
+        </div>
+      </div>
+      <p class="card-desc">100% offline, zero-GPS New Zealand RUC companion with on-device camera odometer OCR, rolling expiry forecasts, 500km/WoF alerts, NZTA block fee optimizer, EV cost-per-km calculator, and free PDF/CSV exports.</p>
+      <div class="capsule-row"><span class="capsule cap-app">#App</span><span class="capsule cap-android">#Android</span><span class="capsule cap-offline">#Offline</span><span class="capsule cap-util">#Utility</span></div>
+      <div class="links">
+        <a href="https://play.google.com/store/apps/details?id=com.uppercase.rucbuddynz" target="_blank" rel="noopener">
+          <svg class="btn-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.87v16.26c0 .8.87 1.29 1.56.88l13.94-8.13a1.02 1.02 0 0 0 0-1.76L6.56 2.99A1.02 1.02 0 0 0 5 3.87z"/></svg>
+          Google Play
+        </a>
+        <a class="alt" href="/privacy/rucbuddynz/">Privacy Policy</a>
+      </div>
+    </article>
+
+    <article class="card app-card" data-category="app">
+      <div class="card-head">
+        <div class="app-icon"><img src="/icons/kovaktse.png" alt="KöVakt SE icon" width="72" height="72"></div>
+        <div class="card-meta">
+          <div class="badge-row">
+            <span class="tag tag-new">New</span>
+            <span class="tag tag-purple">House &amp; Home · SE</span>
+          </div>
+          <h2>KöVakt SE: Bostadskö Tracker</h2>
+        </div>
+      </div>
+      <p class="card-desc">Privacy-first, zero-credential Swedish housing queue watchdog with 440+ pre-loaded municipal, private &amp; student queues, city köpoäng counter, escalating 30d/7d/1d alerts, and clean PDF/CSV exports.</p>
+      <div class="capsule-row"><span class="capsule cap-app">#App</span><span class="capsule cap-android">#Android</span><span class="capsule cap-util">#Utility</span></div>
+      <div class="links">
+        <a href="https://play.google.com/store/apps/details?id=com.uppercase.kovaktse" target="_blank" rel="noopener">
+          <svg class="btn-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.87v16.26c0 .8.87 1.29 1.56.88l13.94-8.13a1.02 1.02 0 0 0 0-1.76L6.56 2.99A1.02 1.02 0 0 0 5 3.87z"/></svg>
+          Google Play
+        </a>
+        <a class="alt" href="/privacy/kovaktse/">Privacy Policy</a>
+      </div>
+    </article>
+
+    <article class="card app-card" data-category="app">
+      <div class="card-head">
+        <div class="app-icon"><img src="/icons/rentrightsuk.png" alt="RentRights UK icon" width="72" height="72"></div>
+        <div class="card-meta">
+          <div class="badge-row">
+            <span class="tag tag-new">New</span>
+            <span class="tag tag-blue">UK Tenant Vault</span>
+          </div>
+          <h2>RentRights UK: Tenant Vault</h2>
+        </div>
+      </div>
+      <p class="card-desc">Offline UK move-in &amp; move-out SHA-256 photo inventory vault, Section 13 Form 4A rent-increase validator, Section 8 / 21 notice checker, Awaab's Law mould &amp; repair tracker, and 1-tap ADR PDF dossiers.</p>
+      <div class="capsule-row"><span class="capsule cap-app">#App</span><span class="capsule cap-android">#Android</span><span class="capsule cap-offline">#Offline</span><span class="capsule cap-util">#Utility</span></div>
+      <div class="links">
+        <a href="https://play.google.com/store/apps/details?id=com.uppercase.rentrightsuk" target="_blank" rel="noopener">
+          <svg class="btn-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.87v16.26c0 .8.87 1.29 1.56.88l13.94-8.13a1.02 1.02 0 0 0 0-1.76L6.56 2.99A1.02 1.02 0 0 0 5 3.87z"/></svg>
+          Google Play
+        </a>
+        <a class="alt" href="/privacy/rentrightsuk/">Privacy Policy</a>
+      </div>
+    </article>
+
+    <article class="card app-card" data-category="app">
+      <div class="card-head">
+        <div class="app-icon"><img src="/icons/healthyhomesauditnz.png" alt="HealthyHomes Audit NZ icon" width="72" height="72"></div>
+        <div class="card-meta">
+          <div class="badge-row">
+            <span class="tag tag-new">New</span>
+            <span class="tag tag-green">House &amp; Home · NZ</span>
+          </div>
+          <h2>HealthyHomes Audit NZ</h2>
+        </div>
+      </div>
+      <p class="card-desc">Offline 5-standard New Zealand rental compliance checklist, 18°C living-room heating estimator, indoor humidity &amp; mould photo vault, and 1-tap PDF binder &amp; 14-day notice generator.</p>
+      <div class="capsule-row"><span class="capsule cap-app">#App</span><span class="capsule cap-android">#Android</span><span class="capsule cap-offline">#Offline</span><span class="capsule cap-util">#Utility</span></div>
+      <div class="links">
+        <a href="https://play.google.com/store/apps/details?id=com.uppercase.healthyhomesauditnz" target="_blank" rel="noopener">
+          <svg class="btn-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.87v16.26c0 .8.87 1.29 1.56.88l13.94-8.13a1.02 1.02 0 0 0 0-1.76L6.56 2.99A1.02 1.02 0 0 0 5 3.87z"/></svg>
+          Google Play
+        </a>
+        <a class="alt" href="/privacy/healthyhomesauditnz/">Privacy Policy</a>
+      </div>
+    </article>
+
+
+    <article class="card app-card" data-category="app"><div class="card-head"><div class="app-icon"><img src="/icons/bondguardau.png" alt="BondGuard AU" width="64" height="64"></div><div class="card-meta"><h2>BondGuard AU</h2><p class="pkg">com.uppercase.bondguardau</p></div></div><p class="card-desc">Keep room photos, compare entry and exit conditions and export rental evidence offline. Coming soon for Android.</p>
+      <div class="capsule-row"><span class="capsule cap-app">#App</span><span class="capsule cap-android">#Android</span><span class="capsule cap-offline">#Offline</span><span class="capsule cap-util">#Utility</span></div><div class="links single"><a href="/privacy/bondguardau/">Privacy Policy</a></div></article>
+<article class="card app-card" data-category="app">
+      <div class="card-head">
+        <div class="app-icon"><img src="/icons/homevault360.png" alt="HomeVault 360 icon" width="72" height="72"></div>
+        <div class="card-meta">
+          <div class="badge-row">
+            <span class="tag tag-new">New</span>
+            <span class="tag tag-blue">House &amp; Home</span>
+          </div>
+          <h2>HomeVault 360: Appliance Log</h2>
+        </div>
+      </div>
+      <p class="card-desc">Snap appliance nameplate labels with on-device OCR, check live U.S. CPSC recalls, save exact MERV filter sizes &amp; paint codes, find PDF manuals, and export buyer handover ZIP+PDF packs offline.</p>
+      <div class="capsule-row"><span class="capsule cap-app">#App</span><span class="capsule cap-android">#Android</span><span class="capsule cap-offline">#Offline</span><span class="capsule cap-util">#Utility</span></div>
+      <div class="links">
+        <a href="https://play.google.com/store/apps/details?id=com.uppercase.homevault360" target="_blank" rel="noopener">
+          <svg class="btn-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.87v16.26c0 .8.87 1.29 1.56.88l13.94-8.13a1.02 1.02 0 0 0 0-1.76L6.56 2.99A1.02 1.02 0 0 0 5 3.87z"/></svg>
+          Google Play
+        </a>
+        <a class="alt" href="/privacy/homevault360/">Privacy Policy</a>
+      </div>
+    </article>
+
+    <article class="card app-card" data-category="game">
+      <div class="card-head">
+        <div class="app-icon"><img src="/icons/subasobo.png" alt="Subasobo icon" width="72" height="72"></div>
+        <div class="card-meta">
+          <div class="badge-row">
+            <span class="tag tag-new">New</span>
+            <span class="tag tag-blue">Physics Puzzle</span>
+          </div>
+          <h2>Subasobo: Jelly Merge</h2>
+        </div>
+      </div>
+      <p class="card-desc">Aim squishy jellies, merge matching numbers, and keep the tank from overflowing! Smooth wobble physics, auto-saved runs, offline play, and optional ad-free Pro.</p>
+      <div class="capsule-row"><span class="capsule cap-game">#Game</span><span class="capsule cap-android">#Android</span><span class="capsule cap-offline">#Offline</span><span class="capsule cap-free">#Free</span></div>
+      <div class="links">
+        <a href="https://play.google.com/store/apps/details?id=com.uppercase.subasobo" target="_blank" rel="noopener">
+          <svg class="btn-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.87v16.26c0 .8.87 1.29 1.56.88l13.94-8.13a1.02 1.02 0 0 0 0-1.76L6.56 2.99A1.02 1.02 0 0 0 5 3.87z"/></svg>
+          Google Play
+        </a>
+        <a class="alt" href="/privacy/subasobo/">Privacy Policy</a>
+      </div>
+    </article>
+
+    <article class="card app-card" data-category="game">
+      <div class="card-head">
+        <div class="app-icon"><img src="/icons/sobu-jellies.png" alt="SobuJellies icon" width="72" height="72"></div>
+        <div class="card-meta">
+          <div class="badge-row">
+            <span class="tag tag-new">New</span>
+            <span class="tag tag-purple">Physics Puzzle</span>
+          </div>
+          <h2>SobuJellies: Soft Merge 2048</h2>
+        </div>
+      </div>
+      <p class="card-desc">Aim, launch &amp; merge ultra-squishy soft-body jellies with volume-preserving physics, watery ASMR audio, tiered haptics, daily goals, and optional ad-free Pro.</p>
+      <div class="capsule-row"><span class="capsule cap-game">#Game</span><span class="capsule cap-android">#Android</span><span class="capsule cap-free">#Free</span></div>
+      <div class="links">
+        <a href="https://play.google.com/store/apps/details?id=com.uppercase.sobujellies" target="_blank" rel="noopener">
+          <svg class="btn-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.87v16.26c0 .8.87 1.29 1.56.88l13.94-8.13a1.02 1.02 0 0 0 0-1.76L6.56 2.99A1.02 1.02 0 0 0 5 3.87z"/></svg>
+          Google Play
+        </a>
+        <a class="alt" href="/privacy/sobu-jellies/">Privacy Policy</a>
+      </div>
+    </article>
+
+    <article class="card app-card" data-category="app">
+      <div class="card-head">
+        <div class="app-icon"><img src="/icons/pawdose-sync.webp" alt="PawDose Sync icon" width="72" height="72"></div>
+        <div class="card-meta">
+          <div class="badge-row">
+            <span class="tag tag-new">New</span>
+            <span class="tag tag-green">Pet Care</span>
+          </div>
+          <h2>PawDose Sync: Pet Care Log</h2>
+        </div>
+      </div>
+      <p class="card-desc">Coordinate daily pet feeding and medication logs across your household with shared care claims, home screen widget, reminders, and vet-ready PDF summaries.</p>
+      <div class="capsule-row"><span class="capsule cap-app">#App</span><span class="capsule cap-android">#Android</span><span class="capsule cap-util">#Utility</span></div>
+      <div class="links">
+        <a href="https://play.google.com/store/apps/details?id=com.uppercase.pawdosesync" target="_blank" rel="noopener">
+          <svg class="btn-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.87v16.26c0 .8.87 1.29 1.56.88l13.94-8.13a1.02 1.02 0 0 0 0-1.76L6.56 2.99A1.02 1.02 0 0 0 5 3.87z"/></svg>
+          Google Play
+        </a>
+        <a class="alt" href="/privacy/pawdose-sync/">Privacy Policy</a>
+      </div>
+    </article>
+
+    <article class="card app-card" data-category="app">
+      <div class="card-head">
+        <div class="app-icon"><img src="/icons/tankledger.webp" alt="TankLedger icon" width="72" height="72"></div>
+        <div class="card-meta">
+          <div class="badge-row">
+            <span class="tag tag-new">New</span>
+            <span class="tag tag-blue">Aquarium Tools</span>
+          </div>
+          <h2>TankLedger: Aquarium Water Log</h2>
+        </div>
+      </div>
+      <p class="card-desc">Fast 100% offline freshwater &amp; reef water parameter log with 3-tap Wet-Hands entry, built-in API/Salifert/Red Sea/Hanna test-kit timers, dosing calculators, and free CSV export.</p>
+      <div class="capsule-row"><span class="capsule cap-app">#App</span><span class="capsule cap-android">#Android</span><span class="capsule cap-offline">#Offline</span><span class="capsule cap-util">#Utility</span></div>
+      <div class="links">
+        <a href="https://play.google.com/store/apps/details?id=com.uppercase.tankledger" target="_blank" rel="noopener">
+          <svg class="btn-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.87v16.26c0 .8.87 1.29 1.56.88l13.94-8.13a1.02 1.02 0 0 0 0-1.76L6.56 2.99A1.02 1.02 0 0 0 5 3.87z"/></svg>
+          Google Play
+        </a>
+        <a class="alt" href="/privacy/tankledger/">Privacy Policy</a>
+      </div>
+    </article>
+
+    <article class="card app-card" data-category="app">
+      <div class="card-head">
+        <div class="app-icon"><img src="/icons/anime-ar-drawing.webp" alt="Anime AR Draw icon" width="72" height="72"></div>
+        <div class="card-meta">
+          <div class="badge-row">
+            <span class="tag tag-new">New</span>
+            <span class="tag tag-coral">Anime AR Drawing</span>
+          </div>
+          <h2>Anime AR Draw: Sketch &amp; Trace</h2>
+        </div>
+      </div>
+      <p class="card-desc">Trace original anime &amp; manga line art onto real paper via AR camera or Screen Lightbox, convert any photo to line art offline, and keep your daily sketch streak — with zero mid-drawing ads.</p>
+      <div class="capsule-row"><span class="capsule cap-app">#App</span><span class="capsule cap-android">#Android</span><span class="capsule cap-offline">#Offline</span><span class="capsule cap-free">#Free</span></div>
+      <div class="links">
+        <a href="https://play.google.com/store/apps/details?id=com.uppercase.animeardrawing" target="_blank" rel="noopener">
+          <svg class="btn-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.87v16.26c0 .8.87 1.29 1.56.88l13.94-8.13a1.02 1.02 0 0 0 0-1.76L6.56 2.99A1.02 1.02 0 0 0 5 3.87z"/></svg>
+          Google Play
+        </a>
+        <a class="alt" href="/privacy/anime-ar-drawing/">Privacy Policy</a>
+      </div>
+    </article>
+
+    <article class="card app-card" data-category="app">
+      <div class="card-head">
+        <div class="app-icon"><img src="/icons/scanvault-local.png" alt="ScanVault Local icon" width="72" height="72"></div>
+        <div class="card-meta">
+          <div class="badge-row">
+            <span class="tag tag-new">New</span>
+            <span class="tag tag-green">PDF Scanner</span>
+          </div>
+          <h2>ScanVault Local: PDF Scanner</h2>
+        </div>
+      </div>
+      <p class="card-desc">100% offline PDF &amp; receipt scanner with zero accounts and zero watermarks. On-device OCR, one-tap &lt;1MB portal compression, signatures, and AES-256 locked folders.</p>
+      <div class="capsule-row"><span class="capsule cap-app">#App</span><span class="capsule cap-android">#Android</span><span class="capsule cap-offline">#Offline</span><span class="capsule cap-util">#Utility</span></div>
+      <div class="links">
+        <a href="https://play.google.com/store/apps/details?id=com.uppercase.scanvaultlocal" target="_blank" rel="noopener">
+          <svg class="btn-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.87v16.26c0 .8.87 1.29 1.56.88l13.94-8.13a1.02 1.02 0 0 0 0-1.76L6.56 2.99A1.02 1.02 0 0 0 5 3.87z"/></svg>
+          Google Play
+        </a>
+        <a class="alt" href="/privacy/scanvault-local/">Privacy Policy</a>
+      </div>
+    </article>
+
+    <article class="card app-card" data-category="app">
+      <div class="card-head">
+        <div class="app-icon"><img src="/icons/printscale-exact.webp" alt="PrintScale Exact icon" width="72" height="72"></div>
+        <div class="card-meta">
+          <div class="badge-row">
+            <span class="tag tag-new">New</span>
+            <span class="tag tag-purple">Photography</span>
+          </div>
+          <h2>PrintScale Exact</h2>
+        </div>
+      </div>
+      <p class="card-desc">Crop passport, visa, and custom-size photos, then arrange exact-size 300 DPI print sheets on 4 × 6, 5 × 7, A4, or Letter paper — processed offline on your device.</p>
+      <div class="capsule-row"><span class="capsule cap-app">#App</span><span class="capsule cap-android">#Android</span><span class="capsule cap-offline">#Offline</span><span class="capsule cap-free">#Free</span></div>
+      <div class="links">
+        <a href="https://play.google.com/store/apps/details?id=com.uppercase.printscaleexact" target="_blank" rel="noopener">
+          <svg class="btn-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.87v16.26c0 .8.87 1.29 1.56.88l13.94-8.13a1.02 1.02 0 0 0 0-1.76L6.56 2.99A1.02 1.02 0 0 0 5 3.87z"/></svg>
+          Google Play
+        </a>
+        <a class="alt" href="/privacy/printscale-exact/">Privacy Policy</a>
+      </div>
+    </article>
+
+    <article class="card app-card" data-category="app">
+      <div class="card-head">
+        <div class="app-icon"><img src="/icons/faceform-ai.png" alt="FaceForm AI icon" width="72" height="72"></div>
+        <div class="card-meta">
+          <div class="badge-row">
+            <span class="tag tag-purple">Beauty &amp; Style</span>
+          </div>
+          <h2>FaceForm AI: Face Shape Style</h2>
+        </div>
+      </div>
+      <p class="card-desc">100% on-device face shape &amp; proportion scanner with interactive landmark calipers and tailored hairstyle, glasses frame, and beard recommendations.</p>
+      <div class="capsule-row"><span class="capsule cap-app">#App</span><span class="capsule cap-android">#Android</span><span class="capsule cap-util">#Utility</span></div>
+      <div class="links">
+        <a href="https://play.google.com/store/apps/details?id=com.uppercase.myfaceshapefacedetector" target="_blank" rel="noopener">
+          <svg class="btn-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.87v16.26c0 .8.87 1.29 1.56.88l13.94-8.13a1.02 1.02 0 0 0 0-1.76L6.56 2.99A1.02 1.02 0 0 0 5 3.87z"/></svg>
+          Google Play
+        </a>
+        <a class="alt" href="/privacy/faceform-ai/">Privacy Policy</a>
+      </div>
+    </article>
+
+    <article class="card app-card" data-category="app">
+      <div class="card-head">
+        <div class="app-icon"><img src="/icons/filepilot.png" alt="FilePilot icon" width="72" height="72"></div>
+        <div class="card-meta">
+          <div class="badge-row">
+            <span class="tag tag-blue">File Manager</span>
+          </div>
+          <h2>FilePilot: Offline File Manager</h2>
+        </div>
+      </div>
+      <p class="card-desc">Know what's taking your storage. Offline file browser with Storage Detective, duplicate finder, ZIP tools, APK inspector, and fast local search.</p>
+      <div class="capsule-row"><span class="capsule cap-app">#App</span><span class="capsule cap-android">#Android</span><span class="capsule cap-offline">#Offline</span><span class="capsule cap-private">#Private</span></div>
+      <div class="links">
+        <a href="https://play.google.com/store/apps/details?id=com.uppercase.filepilot" target="_blank" rel="noopener">
+          <svg class="btn-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.87v16.26c0 .8.87 1.29 1.56.88l13.94-8.13a1.02 1.02 0 0 0 0-1.76L6.56 2.99A1.02 1.02 0 0 0 5 3.87z"/></svg>
+          Google Play
+        </a>
+        <a class="alt" href="/privacy/filepilot/">Privacy Policy</a>
+      </div>
+    </article>
+
+    <article class="card app-card" data-category="app">
+      <div class="card-head">
+        <div class="app-icon"><img src="/icons/framex.png" alt="FrameX icon" width="72" height="72"></div>
+        <div class="card-meta">
+          <div class="badge-row">
+            <span class="tag tag-coral">Gaming Utility</span>
+          </div>
+          <h2>FrameX: Gaming Performance Toolkit</h2>
+        </div>
+      </div>
+      <p class="card-desc">Know your device and optimize your game! Real display refresh-rate diagnostics, live floating Hz &amp; thermal HUD overlay, hardware benchmarks, and game compatibility checks.</p>
+      <div class="capsule-row"><span class="capsule cap-app">#App</span><span class="capsule cap-android">#Android</span><span class="capsule cap-free">#Free</span></div>
+      <div class="links">
+        <a href="https://play.google.com/store/apps/details?id=com.uppercase.framex_fps_unlocker" target="_blank" rel="noopener">
+          <svg class="btn-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.87v16.26c0 .8.87 1.29 1.56.88l13.94-8.13a1.02 1.02 0 0 0 0-1.76L6.56 2.99A1.02 1.02 0 0 0 5 3.87z"/></svg>
+          Google Play
+        </a>
+        <a class="alt" href="/privacy/framex/">Privacy Policy</a>
+      </div>
+    </article>
+
+    <article class="card app-card" data-category="game">
+      <div class="card-head">
+        <div class="app-icon">
+          <img src="/icons/ludo-pro.png" alt="Ludo Pro icon" width="72" height="72">
+        </div>
+        <div class="card-meta">
+          <div class="badge-row">
+            <span class="tag tag-green">Board Game</span>
+          </div>
+          <h2>Ludo Pro: Board Dice Game</h2>
+        </div>
+      </div>
+      <p class="card-desc">100% fair dice Ludo with 30 adventure levels, Joker &amp; Knight pawns, offline Pass &amp; Play, and zero mid-game ads.</p>
+      <div class="capsule-row"><span class="capsule cap-game">#Game</span><span class="capsule cap-android">#Android</span><span class="capsule cap-offline">#Offline</span><span class="capsule cap-free">#Free</span></div>
+      <div class="links">
+        <a href="https://play.google.com/store/apps/details?id=com.uppercase.ludopro" target="_blank" rel="noopener">
+          <svg class="btn-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.87v16.26c0 .8.87 1.29 1.56.88l13.94-8.13a1.02 1.02 0 0 0 0-1.76L6.56 2.99A1.02 1.02 0 0 0 5 3.87z"/></svg>
+          Google Play
+        </a>
+        <a class="alt" href="/privacy/ludo-pro/">Privacy Policy</a>
+      </div>
+    </article>
+
+    <article class="card app-card" data-category="game">
+      <div class="card-head">
+        <div class="app-icon">
+          <img src="/icons/traffic-warden.png" alt="Traffic Warden VIP icon" width="72" height="72">
+        </div>
+        <div class="card-meta">
+          <div class="badge-row">
+            <span class="tag tag-gold">Traffic Puzzle</span>
+          </div>
+          <h2>Traffic Warden VIP</h2>
+        </div>
+      </div>
+      <p class="card-desc">Clear the megacity gridlock! Slide vehicles, escort VIP convoys, earn stars, and climb the Warden ranks completely offline.</p>
+      <div class="capsule-row"><span class="capsule cap-game">#Game</span><span class="capsule cap-android">#Android</span><span class="capsule cap-offline">#Offline</span><span class="capsule cap-free">#Free</span></div>
+      <div class="links">
+        <a href="https://play.google.com/store/apps/details?id=com.uppercase.trafficwarden_clearthetraffic" target="_blank" rel="noopener">
+          <svg class="btn-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.87v16.26c0 .8.87 1.29 1.56.88l13.94-8.13a1.02 1.02 0 0 0 0-1.76L6.56 2.99A1.02 1.02 0 0 0 5 3.87z"/></svg>
+          Google Play
+        </a>
+        <a class="alt" href="/privacy/traffic-warden/">Privacy Policy</a>
+      </div>
+    </article>
+
+    <article class="card app-card" data-category="app">
+      <div class="card-head">
+        <div class="app-icon">
+          <img src="/icons/tracecraft.png" alt="TraceCraft icon" width="72" height="72">
+        </div>
+        <div class="card-meta">
+          <div class="badge-row">
+            <span class="tag tag-purple">AR Drawing</span>
+          </div>
+          <h2>TraceCraft: AR Drawing</h2>
+        </div>
+      </div>
+      <p class="card-desc">Trace templates or your own photos onto paper using a live camera overlay, sketch converter, and guided daily challenges.</p>
+      <div class="capsule-row"><span class="capsule cap-app">#App</span><span class="capsule cap-android">#Android</span><span class="capsule cap-free">#Free</span></div>
+      <div class="links">
+        <a href="https://play.google.com/store/apps/details?id=com.uppercase.tracecraft" target="_blank" rel="noopener">
+          <svg class="btn-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.87v16.26c0 .8.87 1.29 1.56.88l13.94-8.13a1.02 1.02 0 0 0 0-1.76L6.56 2.99A1.02 1.02 0 0 0 5 3.87z"/></svg>
+          Google Play
+        </a>
+        <a class="alt" href="/privacy/tracecraft/">Privacy Policy</a>
+      </div>
+    </article>
+
+    <article class="card app-card" data-category="game">
+      <div class="card-head">
+        <div class="app-icon">
+          <img src="/icons/charades-original.png" alt="Charades Original icon" width="72" height="72">
+        </div>
+        <div class="card-meta">
+          <div class="badge-row">
+            <span class="tag tag-coral">Party Game</span>
+          </div>
+          <h2>Charades Original</h2>
+        </div>
+      </div>
+      <p class="card-desc">Hold the phone to your forehead, tilt to score, and act it out! Offline party decks, team battles, and custom word packs.</p>
+      <div class="capsule-row"><span class="capsule cap-game">#Game</span><span class="capsule cap-android">#Android</span><span class="capsule cap-offline">#Offline</span><span class="capsule cap-free">#Free</span></div>
+      <div class="links">
+        <a href="https://play.google.com/store/apps/details?id=com.uppercase.charades_original" target="_blank" rel="noopener">
+          <svg class="btn-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.87v16.26c0 .8.87 1.29 1.56.88l13.94-8.13a1.02 1.02 0 0 0 0-1.76L6.56 2.99A1.02 1.02 0 0 0 5 3.87z"/></svg>
+          Google Play
+        </a>
+        <a class="alt" href="/privacy/charades-original/">Privacy Policy</a>
+      </div>
+    </article>
+
+    <article class="card app-card" data-category="app">
+      <div class="card-head">
+        <div class="app-icon"><img src="/icons/shiftledger.svg" alt="ShiftLedger icon" width="72" height="72"></div>
+        <div class="card-meta">
+          <div class="badge-row">
+            <span class="tag tag-green">Work &amp; Pay</span>
+          </div>
+          <h2>ShiftLedger: Work Hours &amp; Pay</h2>
+        </div>
+      </div>
+      <p class="card-desc">Offline shift &amp; timesheet tracker with live clock-in timer, federal &amp; California overtime rules, forgot-to-clock-out reminders, and free PDF &amp; Excel (.xlsx) exports.</p>
+      <div class="capsule-row"><span class="capsule cap-app">#App</span><span class="capsule cap-android">#Android</span><span class="capsule cap-offline">#Offline</span><span class="capsule cap-util">#Utility</span></div>
+      <div class="links">
+        <a href="https://play.google.com/store/apps/details?id=com.uppercase.shiftledger" target="_blank" rel="noopener">
+          <svg class="btn-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.87v16.26c0 .8.87 1.29 1.56.88l13.94-8.13a1.02 1.02 0 0 0 0-1.76L6.56 2.99A1.02 1.02 0 0 0 5 3.87z"/></svg>
+          Google Play
+        </a>
+        <a class="alt" href="/privacy/shiftledger/">Privacy Policy</a>
+      </div>
+    </article>
+
+    <article class="card app-card" data-category="app">
+      <div class="card-head">
+        <div class="app-icon"><img src="/icons/warrantynest.webp" alt="WarrantyNest icon" width="72" height="72"></div>
+        <div class="card-meta">
+          <div class="badge-row">
+            <span class="tag tag-gold">Receipts &amp; Warranty</span>
+          </div>
+          <h2>WarrantyNest: Receipt Keeper</h2>
+        </div>
+      </div>
+      <p class="card-desc">Snap receipts with on-device OCR, track return windows and warranty countdowns with deadline alerts, export claim-ready PDFs, and back up locally to ZIP.</p>
+      <div class="capsule-row"><span class="capsule cap-app">#App</span><span class="capsule cap-android">#Android</span><span class="capsule cap-util">#Utility</span></div>
+      <div class="links">
+        <a href="https://play.google.com/store/apps/details?id=com.uppercase.warrantynest_receiptkeeper" target="_blank" rel="noopener">
+          <svg class="btn-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.87v16.26c0 .8.87 1.29 1.56.88l13.94-8.13a1.02 1.02 0 0 0 0-1.76L6.56 2.99A1.02 1.02 0 0 0 5 3.87z"/></svg>
+          Google Play
+        </a>
+        <a class="alt" href="/privacy/warrantynest/">Privacy Policy</a>
+      </div>
+    </article>
+
+    <article class="card app-card" data-category="app">
+      <div class="card-head">
+        <div class="app-icon"><img src="/icons/payprep.webp" alt="PayPrep icon" width="72" height="72"></div>
+        <div class="card-meta">
+          <div class="badge-row">
+            <span class="tag tag-blue">Exam Prep</span>
+          </div>
+          <h2>PayPrep: FPC &amp; CPP Exam Prep</h2>
+        </div>
+      </div>
+      <p class="card-desc">Offline study companion for US FPC &amp; CPP payroll certifications with topic practice, worked calculation drills, timed full-length mocks, and federal tax reference tables.</p>
+      <div class="capsule-row"><span class="capsule cap-app">#App</span><span class="capsule cap-android">#Android</span><span class="capsule cap-offline">#Offline</span><span class="capsule cap-free">#Free</span></div>
+      <div class="links">
+        <a href="https://play.google.com/store/apps/details?id=com.uppercase.payprep_fpccppexamprep" target="_blank" rel="noopener">
+          <svg class="btn-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.87v16.26c0 .8.87 1.29 1.56.88l13.94-8.13a1.02 1.02 0 0 0 0-1.76L6.56 2.99A1.02 1.02 0 0 0 5 3.87z"/></svg>
+          Google Play
+        </a>
+        <a class="alt" href="/privacy/payprep/">Privacy Policy</a>
+      </div>
+    </article>
+
+    <article class="card app-card" data-category="app">
+      <div class="card-head">
+        <div class="app-icon">
+          <img src="/icons/8k-gaming-wallpapers.svg" alt="8K Gaming Wallpapers icon" width="72" height="72">
+        </div>
+        <div class="card-meta">
+          <div class="badge-row">
+            <span class="tag tag-blue">Live Wallpaper</span>
+          </div>
+          <h2>8K Gaming Wallpapers: HUD Live</h2>
+        </div>
+      </div>
+      <p class="card-desc">Turn your phone into a game! A live HUD wallpaper where your battery is your HP and the day is your XP, plus unlimited neon wallpapers made on your phone.</p>
+      <div class="capsule-row"><span class="capsule cap-app">#App</span><span class="capsule cap-android">#Android</span><span class="capsule cap-free">#Free</span></div>
+      <div class="links">
+        <a href="https://play.google.com/store/apps/details?id=com.uppercase.a8kgamingwallpapers" target="_blank" rel="noopener">
+          <svg class="btn-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.87v16.26c0 .8.87 1.29 1.56.88l13.94-8.13a1.02 1.02 0 0 0 0-1.76L6.56 2.99A1.02 1.02 0 0 0 5 3.87z"/></svg>
+          Google Play
+        </a>
+        <a class="alt" href="/privacy/8k-gaming-wallpapers/">Privacy Policy</a>
+      </div>
+    </article>
+
+    <article class="card app-card" data-category="game">
+      <div class="card-head">
+        <div class="app-icon">
+          <img src="/icons/animal-coloring.png" alt="Animal Coloring: Learn &amp; Paint icon" width="72" height="72">
+        </div>
+        <div class="card-meta">
+          <div class="badge-row">
+            <span class="tag tag-gold">Kids Coloring</span>
+          </div>
+          <h2>Animal Coloring: Learn &amp; Paint</h2>
+        </div>
+      </div>
+      <p class="card-desc">Tap to color 32 cute animals! An easy, cheerful coloring game with spoken color names designed for toddlers and kids.</p>
+      <div class="capsule-row"><span class="capsule cap-game">#Game</span><span class="capsule cap-android">#Android</span><span class="capsule cap-family">#FamilyFriendly</span></div>
+      <div class="links">
+        <a href="https://play.google.com/store/apps/details?id=com.uppercase.animalcoloringgame_learnandpaint" target="_blank" rel="noopener">
+          <svg class="btn-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.87v16.26c0 .8.87 1.29 1.56.88l13.94-8.13a1.02 1.02 0 0 0 0-1.76L6.56 2.99A1.02 1.02 0 0 0 5 3.87z"/></svg>
+          Google Play
+        </a>
+        <a class="alt" href="/privacy/animal-coloring/">Privacy Policy</a>
+      </div>
+    </article>
+
+    <article class="card app-card" data-category="game">
+      <div class="card-head">
+        <div class="app-icon">
+          <img src="/icons/arrow-escape.png" alt="Arrow Escape: Tap Puzzle icon" width="72" height="72">
+        </div>
+        <div class="card-meta">
+          <div class="badge-row">
+            <span class="tag tag-green">Logic Puzzle</span>
+          </div>
+          <h2>Arrow Escape: Tap Puzzle</h2>
+        </div>
+      </div>
+      <p class="card-desc">Tap the arrows in the right order and clear the board! Crisp, brain-teasing endless logic puzzles for quick play anytime.</p>
+      <div class="capsule-row"><span class="capsule cap-game">#Game</span><span class="capsule cap-android">#Android</span><span class="capsule cap-free">#Free</span></div>
+      <div class="links">
+        <a href="https://play.google.com/store/apps/details?id=com.uppercase.ArrowEscape" target="_blank" rel="noopener">
+          <svg class="btn-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.87v16.26c0 .8.87 1.29 1.56.88l13.94-8.13a1.02 1.02 0 0 0 0-1.76L6.56 2.99A1.02 1.02 0 0 0 5 3.87z"/></svg>
+          Google Play
+        </a>
+        <a class="alt" href="/privacy/arrow-escape/">Privacy Policy</a>
+      </div>
+    </article>
+
+    <article class="card app-card" data-category="game">
+      <div class="card-head">
+        <div class="app-icon">
+          <img src="/icons/poyon-oil.png" alt="Poyon Oil: 125 Shootout icon" width="72" height="72">
+        </div>
+        <div class="card-meta">
+          <div class="badge-row">
+            <span class="tag tag-coral">Arcade Action</span>
+          </div>
+          <h2>Poyon Oil: 125 Shootout</h2>
+        </div>
+      </div>
+      <p class="card-desc">Tap fast and stop the 125 riders! Wheelies, dodges, police chases, and endless fast-paced street waves.</p>
+      <div class="capsule-row"><span class="capsule cap-game">#Game</span><span class="capsule cap-android">#Android</span><span class="capsule cap-free">#Free</span></div>
+      <div class="links">
+        <a href="https://play.google.com/store/apps/details?id=com.uppercase.poyonoil" target="_blank" rel="noopener">
+          <svg class="btn-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.87v16.26c0 .8.87 1.29 1.56.88l13.94-8.13a1.02 1.02 0 0 0 0-1.76L6.56 2.99A1.02 1.02 0 0 0 5 3.87z"/></svg>
+          Google Play
+        </a>
+        <a class="alt" href="/privacy/poyon-oil/">Privacy Policy</a>
+      </div>
+    </article>
+
+  </div>
+  <div class="empty-state" id="empty-state">No apps match your search. Try another keyword or filter!</div>
+</main>
+
+<footer>
+<div class="copy-bar" role="group" aria-label="Quick copy actions">
+  <button class="copy-btn copy-email" type="button" data-copy="uppercase.space@gmail.com" aria-label="Copy email address">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+    <span>Copy Email</span>
+  </button>
+  <button class="copy-btn copy-web" type="button" data-copy="https://uppercase.space" aria-label="Copy website address">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+    <span>Copy Web Address</span>
+  </button>
+</div>
+  <p>Developed by Malik Abdul Hadi with ❤️</p>
+  <p>Product of Pakistan <span class="flag"><svg class="pk-flag" viewBox="0 0 30 20" role="img" aria-label="Pakistan flag"><rect width="30" height="20" fill="#01411C"/><rect width="7.5" height="20" fill="#FFFFFF"/><circle cx="19" cy="10" r="5.5" fill="#FFFFFF"/><circle cx="20.6" cy="8.9" r="4.8" fill="#01411C"/><path d="M21.8,6.6 L22.3,8 L23.8,8 L22.6,8.9 L23,10.3 L21.8,9.4 L20.6,10.3 L21,8.9 L19.8,8 L21.3,8 Z" fill="#FFFFFF"/></svg></span></p>
+  <p>Enquiries: <a href="mailto:Uppercase.space@gmail.com">Uppercase.space@gmail.com</a></p>
+  <p class="muted">© 2026 Uppercase.space · <a href="/privacy/">All privacy policies</a> · <a href="/terms/">Terms of service</a></p>
+</footer>
+
+<script>
+(function(){
+  var buttons = document.querySelectorAll('.filter-btn');
+  var cards = document.querySelectorAll('.app-card');
+  var search = document.getElementById('catalog-search');
+  var empty = document.getElementById('empty-state');
+  var activeFilter = 'all';
+
+  function apply(){
+    var q = search ? search.value.trim().toLowerCase() : '';
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = activeFilter === 'all' || card.getAttribute('data-category') === activeFilter;
+      var textOk = !q || card.textContent.toLowerCase().indexOf(q) !== -1;
+      var show = catOk && textOk;
+      card.classList.toggle('is-hidden', !show);
+      if (show) visible++;
+    });
+    if (empty) empty.classList.toggle('is-visible', visible === 0);
+  }
+
+  buttons.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      activeFilter = btn.getAttribute('data-filter');
+      buttons.forEach(function(b){
+        var isOn = b === btn;
+        b.classList.toggle('active', isOn);
+        b.setAttribute('aria-pressed', isOn ? 'true' : 'false');
+      });
+      apply();
+    });
+  });
+
+  if (search) search.addEventListener('input', apply);
+
+  // Accurate live counts
+  var allC = cards.length, gC = 0, aC = 0;
+  cards.forEach(function(c){
+    if (c.getAttribute('data-category') === 'game') gC++;
+    else aC++;
+  });
+  var bAll = document.querySelector('[data-filter="all"] .filter-count');
+  var bGame = document.querySelector('[data-filter="game"] .filter-count');
+  var bApp = document.querySelector('[data-filter="app"] .filter-count');
+  if (bAll) bAll.textContent = allC;
+  if (bGame) bGame.textContent = gC;
+  if (bApp) bApp.textContent = aC;
+})();
+</script>
+<script>
+(function(){
+  var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var canHover = window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+  if (!reduceMotion && canHover) {
+    document.querySelectorAll('.app-card, .policy-card').forEach(function(card){
+      card.addEventListener('pointermove', function(e){
+        var r = card.getBoundingClientRect();
+        var px = (e.clientX - r.left) / r.width;
+        var py = (e.clientY - r.top) / r.height;
+        var ry = (px - 0.5) * 11;
+        var rx = (0.5 - py) * 9;
+        card.classList.add('is-tilting');
+        card.style.setProperty('--rx', rx.toFixed(2) + 'deg');
+        card.style.setProperty('--ry', ry.toFixed(2) + 'deg');
+        card.style.setProperty('--mx', (px * 100).toFixed(1) + '%');
+        card.style.setProperty('--my', (py * 100).toFixed(1) + '%');
+      });
+      card.addEventListener('pointerleave', function(){
+        card.classList.remove('is-tilting');
+        card.style.setProperty('--rx', '0deg');
+        card.style.setProperty('--ry', '0deg');
+      });
+    });
+  }
+  var checkSvg='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>';
+  function copyText(text,cb){
+    if(navigator.clipboard&&window.isSecureContext){
+      navigator.clipboard.writeText(text).then(cb,fallback);
+    }else{fallback();}
+    function fallback(){
+      var ta=document.createElement('textarea');
+      ta.value=text;ta.style.position='fixed';ta.style.opacity='0';
+      document.body.appendChild(ta);ta.focus();ta.select();
+      try{document.execCommand('copy');}catch(e){}
+      document.body.removeChild(ta);cb();
+    }
+  }
+  document.addEventListener('click',function(e){
+    var btn=e.target.closest('.copy-btn[data-copy], .copy-btn[data-copy-url]');
+    if(!btn)return;
+    var val=btn.hasAttribute('data-copy-url') ? window.location.href : btn.getAttribute('data-copy');
+    if(!btn.dataset.origHtml)btn.dataset.origHtml=btn.innerHTML;
+    copyText(val,function(){
+      btn.classList.add('is-copied');
+      btn.innerHTML=checkSvg+'<span>Copied!</span>';
+      clearTimeout(btn._t);
+      btn._t=setTimeout(function(){
+        btn.classList.remove('is-copied');
+        btn.innerHTML=btn.dataset.origHtml;
+      },1600);
+    });
+  });
+})();
+</script>
+</body>
+</html>
+

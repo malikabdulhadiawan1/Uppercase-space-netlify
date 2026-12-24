@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Page not found – Uppercase.space</title>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <div class="header-inner">
+    <h1>OOPS!</h1>
+    <p>This page escaped like an arrow.</p>
+<div class="copy-bar" role="group" aria-label="Quick copy actions">
+  <button class="copy-btn copy-email" type="button" data-copy="uppercase.space@gmail.com" aria-label="Copy email address">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+    <span>Copy Email</span>
+  </button>
+  <button class="copy-btn copy-web" type="button" data-copy="https://uppercase.space" aria-label="Copy website address">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+    <span>Copy Web Address</span>
+  </button>
+</div>
+  </div>
+</header>
+<main>
+  <div class="card center-card">
+    <h2>404 — Page not found</h2>
+    <p>Looking for one of our games, a privacy policy, or <a href="/terms/">terms of service</a>?</p>
+    <div class="links">
+      <a href="/">← Back home</a>
+      <a class="alt" href="/privacy/">Privacy Policies</a>
+    </div>
+  </div>
+</main>
+<footer>
+<div class="copy-bar" role="group" aria-label="Quick copy actions">
+  <button class="copy-btn copy-email" type="button" data-copy="uppercase.space@gmail.com" aria-label="Copy email address">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+    <span>Copy Email</span>
+  </button>
+  <button class="copy-btn copy-web" type="button" data-copy="https://uppercase.space" aria-label="Copy website address">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+    <span>Copy Web Address</span>
+  </button>
+</div>
+  <p>Developed by Malik Abdul Hadi with ❤️ · Product of Pakistan <span class="flag">🇵🇰</span></p>
+</footer>
+<script>
+(function(){
+  var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var canHover = window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+  if (!reduceMotion && canHover) {
+    document.querySelectorAll('.app-card, .policy-card').forEach(function(card){
+      card.addEventListener('pointermove', function(e){
+        var r = card.getBoundingClientRect();
+        var px = (e.clientX - r.left) / r.width;
+        var py = (e.clientY - r.top) / r.height;
+        var ry = (px - 0.5) * 11;
+        var rx = (0.5 - py) * 9;
+        card.classList.add('is-tilting');
+        card.style.setProperty('--rx', rx.toFixed(2) + 'deg');
+        card.style.setProperty('--ry', ry.toFixed(2) + 'deg');
+        card.style.setProperty('--mx', (px * 100).toFixed(1) + '%');
+        card.style.setProperty('--my', (py * 100).toFixed(1) + '%');
+      });
+      card.addEventListener('pointerleave', function(){
+        card.classList.remove('is-tilting');
+        card.style.setProperty('--rx', '0deg');
+        card.style.setProperty('--ry', '0deg');
+      });
+    });
+  }
+  var checkSvg='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>';
+  function copyText(text,cb){
+    if(navigator.clipboard&&window.isSecureContext){
+      navigator.clipboard.writeText(text).then(cb,fallback);
+    }else{fallback();}
+    function fallback(){
+      var ta=document.createElement('textarea');
+      ta.value=text;ta.style.position='fixed';ta.style.opacity='0';
+      document.body.appendChild(ta);ta.focus();ta.select();
+      try{document.execCommand('copy');}catch(e){}
+      document.body.removeChild(ta);cb();
+    }
+  }
+  document.addEventListener('click',function(e){
+    var btn=e.target.closest('.copy-btn[data-copy], .copy-btn[data-copy-url]');
+    if(!btn)return;
+    var val=btn.hasAttribute('data-copy-url') ? window.location.href : btn.getAttribute('data-copy');
+    if(!btn.dataset.origHtml)btn.dataset.origHtml=btn.innerHTML;
+    copyText(val,function(){
+      btn.classList.add('is-copied');
+      btn.innerHTML=checkSvg+'<span>Copied!</span>';
+      clearTimeout(btn._t);
+      btn._t=setTimeout(function(){
+        btn.classList.remove('is-copied');
+        btn.innerHTML=btn.dataset.origHtml;
+      },1600);
+    });
+  });
+})();
+</script>
+</body>
+</html>
