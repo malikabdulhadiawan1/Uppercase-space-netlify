@@ -69,9 +69,9 @@
 <li>Does NOT request INTERNET, CAMERA, RECORD_AUDIO, READ_CONTACTS, CALL_PHONE, LOCATION, or AD_ID permissions.</li>
 </ul>
 <h2>3. Local On-Device Storage</h2>
-<p>All game state and parent preferences—such as sound/music/speech toggles, reduced-motion preference, completed round counts, best move counts, active saved board, and recent layout rotation—are stored strictly in app-private storage on your device so progress survives app restarts. Android cloud backup is disabled (`android:allowBackup=&quot;false&quot;`). Parents or caregivers can clear all saved progress at any time via the adult-gated Parent Settings screen (&quot;Reset saved progress&quot;), or by clearing app data / uninstalling the app.</p>
+<p>All game state and parent preferences—such as sound/music/speech toggles, reduced-motion preference, completed round counts, best move counts, active saved board, and recent layout rotation—are stored strictly in app-private storage on your device so progress survives app restarts. Android cloud backup is disabled (<code>android:allowBackup=&quot;false&quot;</code>). Parents or caregivers can clear all saved progress at any time via the adult-gated Parent Settings screen (&quot;Reset saved progress&quot;), or by clearing app data / uninstalling the app.</p>
 <h2>4. Speech Synthesis</h2>
-<p>When &quot;Spoken prompts&quot; is turned on in Parent Settings, Sound Pairs uses your device&#x27;s built-in on-device TextToSpeech service (queried via standard Android intent `android.intent.action.TTS_SERVICE`) to read animal names aloud. No text or audio is sent to Uppercase.space.</p>
+<p>When &quot;Spoken prompts&quot; is turned on in Parent Settings, Sound Pairs uses your device&#x27;s built-in on-device TextToSpeech service (queried via standard Android intent <code>android.intent.action.TTS_SERVICE</code>) to read animal names aloud. No text or audio is sent to Uppercase.space.</p>
 <h2>5. Children&#x27;s Privacy &amp; Families Safety</h2>
 <p>Sound Pairs is built with child safety first:</p>
 <ul>
