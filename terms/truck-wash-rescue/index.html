@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Terms of Service – Truck Wash Rescue | Uppercase.space</title>
+<meta name="description" content="Terms of Service for Truck Wash Rescue (com.uppercase.truckwashrescue) by Uppercase.space.">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<nav class="topnav">
+  <div class="nav-inner">
+    <a class="brand" href="/">
+      <span class="brand-mark">U</span>
+      <span>Uppercase.space</span>
+    </a>
+    <div class="nav-links">
+      <a href="/">Apps</a>
+      <a href="/privacy/">Privacy Policies</a>
+      <a href="/terms/" class="active">Terms</a>
+    </div>
+  </div>
+</nav>
+
+<main class="policy-wrap">
+  <article class="policy-sheet">
+    <div class="policy-banner">
+      <img src="/banners/truck-wash-rescue.webp" alt="Truck Wash Rescue feature banner">
+    </div>
+    <div class="policy-body">
+      <div class="policy-top">
+        <div class="policy-crumb">
+          <a href="/">← All Apps</a>
+          <a href="/terms/">Terms Index</a>
+          <a href="/privacy/truck-wash-rescue/">Privacy Policy</a>
+        </div>
+        <div class="copy-bar">
+          <button class="copy-btn" type="button" data-copy-url="1">Copy Terms URL</button>
+          <button class="copy-btn" type="button" data-copy="Uppercase.space@gmail.com">Copy Email</button>
+        </div>
+      </div>
+
+      <div class="policy-hero">
+        <img class="policy-hero-icon" src="/icons/truck-wash-rescue.webp" alt="Truck Wash Rescue icon" width="76" height="76">
+        <div class="policy-hero-meta">
+          <div class="pill-row">
+            <span class="pill pill-indigo">Terms of Service</span>
+            <span class="pill pill-blue">Kids · Ages 3–6</span>
+          </div>
+          <h1>Truck Wash Rescue</h1>
+          <p class="policy-sub">Package: <code>com.uppercase.truckwashrescue</code> · Last updated: December 29, 2026</p>
+        </div>
+      </div>
+
+      <div class="policy-content">
+        <p>These Terms of Service govern your use of the Android application <strong>Truck Wash Rescue</strong> (<code>com.uppercase.truckwashrescue</code>), published by Uppercase.space.</p>
+        <h2>1. Personal, Family-Safe License</h2>
+        <p>Uppercase.space grants you a personal, non-exclusive, non-transferable license to install and use Truck Wash Rescue on Android devices you own or manage for non-commercial personal or family play.</p>
+        <h2>2. Offline Storage &amp; Grown-Up Controls</h2>
+        <p>All play progress, saved creations, and settings are stored strictly locally on your device. Parent settings and external support links are placed behind an adult gate. Uninstalling the app or clearing app storage removes local progress.</p>
+        <h2>3. Intellectual Property</h2>
+        <p>All original artwork, illustrations, audio cues, animations, and software code in Truck Wash Rescue are the property of Uppercase.space. You may not redistribute, decompile, or copy the app assets for commercial use.</p>
+        <h2>4. Privacy</h2>
+        <p>Your use of Truck Wash Rescue is governed by its <a href="/privacy/truck-wash-rescue/">Privacy Policy</a>. This release is ad-free, offline-first, and collects zero personal data.</p>
+        <h2>5. Contact</h2>
+        <p>Questions about these Terms? Email <a href="mailto:Uppercase.space@gmail.com">Uppercase.space@gmail.com</a>.</p>
+      </div>
+    </div>
+  </article>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <strong>Uppercase.space</strong>
+      <span>Thoughtful Android apps &amp; family-safe kids games.</span>
+    </div>
+    <div class="footer-links">
+      <a href="/">Catalog</a>
+      <a href="/privacy/">Privacy Policies</a>
+      <a href="/terms/">Terms of Service</a>
+      <a href="mailto:Uppercase.space@gmail.com">Uppercase.space@gmail.com</a>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  var checkSvg = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>';
+  function copyText(text, cb){
+    if(navigator.clipboard && window.isSecureContext){
+      navigator.clipboard.writeText(text).then(cb, fallback);
+    } else { fallback(); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.focus(); ta.select();
+      try { document.execCommand('copy'); } catch(e){}
+      document.body.removeChild(ta); cb();
+    }
+  }
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.copy-btn[data-copy], .copy-btn[data-copy-url]');
+    if(!btn) return;
+    var val = btn.hasAttribute('data-copy-url') ? window.location.href : btn.getAttribute('data-copy');
+    if(!btn.dataset.origHtml) btn.dataset.origHtml = btn.innerHTML;
+    copyText(val, function(){
+      btn.classList.add('is-copied');
+      btn.innerHTML = checkSvg + '<span>Copied</span>';
+      clearTimeout(btn._t);
+      btn._t = setTimeout(function(){
+        btn.classList.remove('is-copied');
+        btn.innerHTML = btn.dataset.origHtml;
+      }, 1600);
+    });
+  });
+})();
+</script>
+</body>
+</html>
